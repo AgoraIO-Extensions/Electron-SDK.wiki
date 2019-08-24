@@ -1,3 +1,5 @@
+
+
 # How To Develop A Plugin
 1. Create a Xcode project & Visual Studio project, for Mac Plugin and VS Plugin respectively. You may take https://github.com/AgoraIO-Community/Agora-Electron-FaceUnity-Plugin as an example start project. You may alternatively use cmake to configure your own lib project for both platform together.
 1. Create your main Plugin source. The source needs to implement IAVFramePlugin.h interfaces including:
@@ -23,3 +25,5 @@
     | Release | Release plugin & cleanup |
 
 1. Build shared libraries, i.e. dylib on macOS and dll on windows. Use registerPlugin api provided by Electron-SDK to load libs into memory, the video/audio frame will start going through your plugin after you initialize and enable your plugin.
+
+![](https://github.com/AgoraIO/Electron-SDK/blob/dev/2.9.0/plugin.png)
