@@ -25,7 +25,7 @@ Navigate to the folder electron-sdk/, replace the dll, include and .lib file by 
 ### 4. Install npm dependency
 `npm install`
 ### 5. Build Electron Environment 
-`npm run build:electron -- --platform=win32 --msvs_version=vs2015`
+`npm run build:electron -- --platform=win32 --msvs_version=vs2015 --electron_version=5.0.8`
 ### 6. Compile in VS
 Navigate to the folder build, open binding.sln by using Visual Studio. After running the compile task successfully, you will see the agora_node_ext.node and the VideoSource.exe in the Release folder.
 ### 7. Replace the binary file compiled by the electron-sdk
@@ -42,7 +42,7 @@ Install nodejs LTS
 ### 2. Install npm dependency
 `npm install`
 ### 3. Build Electron Environment
-`npm run build:electron -- --platform=darwin --arch=x64`
+`npm run build:electron -- --platform=darwin --arch=x64 --electron_version=5.0.8`
 ### 4. Compile in Xcode
 Open build/binding.xcodeproj by using xcode
 ### 5. Replace the binary file compiled by the electron-sdk
