@@ -20,12 +20,12 @@ In newest version you can define installation configuration in package.json (or 
 
 ```
 // .npmrc
-npm_config_agora_electron_dependent=5.0.8
-npm_config_agora_electron_prebuilt=true
-npm_config_agora_electron_platform=darwin
-npm_config_agora_electron_msvs_version=2017
-npm_config_agora_electron_debug=false
-npm_config_agora_electron_silent=false
+agora_electron_dependent=5.0.8
+agora_electron_prebuilt=true
+agora_electron_platform=darwin
+agora_electron_msvs_version=2017
+agora_electron_debug=false
+agora_electron_silent=false
 ```
 
 Properties detail:
